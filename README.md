@@ -275,3 +275,11 @@ Part of the **SuperInstance Exocortex** math fleet:
 MIT © [SuperInstance](https://github.com/SuperInstance)
 
 Part of the [Exocortex](https://github.com/SuperInstance/exocortex) project.
+
+## Proving ground
+
+Measured on the ProArt proving ground, 2026-12-29:
+
+- cargo test on ProArt (CARGO_BUILD_JOBS=2): 15 passed, 0 failed.
+- cargo clippy --all-targets: rc=0, 2 warning lines.
+- no example/bench in repo; test counts above are the measured record.

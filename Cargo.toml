@@ -6,4 +6,9 @@ description = "Sheaf Laplacian computation with coboundary operators, Hodge deco
 license = "MIT"
 repository = "https://github.com/SuperInstance/sheaf-laplacian"
 
+homepage = "https://github.com/SuperInstance/sheaf-laplacian"
+documentation = "https://docs.rs/sheaf-laplacian"
+readme = "README.md"
+keywords = ["sheaf", "laplacian", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
